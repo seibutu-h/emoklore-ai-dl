@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+
+# セッション状態・個人データは公開しない
+session.md
+dice-log.jsonl
+timer-state.json
+battle-map.json
+*.local.md
+scenarios/
+characters/
+logs/
+
+
+
+
+
+
+
+
+
