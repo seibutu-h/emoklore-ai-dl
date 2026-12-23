@@ -1,6 +1,6 @@
 # エモクロアTRPG AI DL
 
-Version 0.8.1（テストプレイ前）
+Version 0.8.2（テストプレイ前）
 
 一人でもエモクロアTRPGを遊べるようにする補助スキルです。DLの代替ではなく、一人遊びの補助を目的としています。まだ実プレイでの検証は済んでいないため、仕様や手順は今後変わる可能性があります。
 
@@ -12,20 +12,31 @@ Version 0.8.1（テストプレイ前）
 
 ## 使い方
 1. 正規に入手したシナリオを用意し、利用条件を確認する（AI利用禁止なら使わない）
-2. 会話でキャラクターを作成する（character-creation.md）
+2. 会話でキャラクターを作成する（character-creation.md）。イメージするキャラを簡単に語ってもらい、そこから能力値と公式技能を割り振る形でもよい
 3. 開始時に選ぶ：GM恩情レベル（オフ／程よく／全力）、相方PCモード（見守り／一緒に悩む）、目安時間（30分／1時間）
 4. 声で行動宣言し、DLが描写と判定を返す。メタ発言は最初に宣言する
 5. 終了・中断は「これはメタ発言です、このシナリオを終了しましょう」。最終手段は通話オフ
 6. 終了後は振り返り酒場シナリオで成長・蘇生・転生をまとめる（end-phase.md）
 
 ## ファイル
-- SKILL.md：進行ルールと制御ブロック
+- README.md：このファイル。概要と使い方
+- SKILL.md：進行ルールと制御ブロック、セッション0チェックリスト
+- character-creation.md：会話から作るキャラ作成。公式技能一覧への案内と、イメージから技能を割り振る手順
+- character-sheet-template.md：人間PCシート雛形（現在HP/MP、共鳴値、蘇生マーク、成長履歴、セーブ地点）
+- end-phase.md：振り返り酒場シナリオ（成長・蘇生・転生）
 - design.md：設計の経緯
 - dice.py：判定ダイス（暗号用乱数＋ログ）
 - session_timer.py：目安時間の経過確認（プル型）
 - battle_map.py：戦闘時の座標マップ
-- companion/：相方PCの役割・状況・キャラシート雛形
-- npc-ledger-template.md / session-log-template.md：台帳と記録の雛形
+- companion/ROLE.md：相方PC役の指示
+- companion/SITUATION-template.md：相方PCへ渡す状況の雛形
+- companion/CHARACTER-template.md：相方PCキャラシート雛形
+- npc-ledger-template.md：NPC・怪異管理表の雛形
+- session-log-template.md：セッションログの雛形
+- CHANGELOG.md：変更履歴
+- GUIDELINES.md：作者としての思い。シナリオ同梱禁止など
+- LICENSE：MITライセンス
+- .gitignore：個人用セッション記録などを公開対象から外す設定
 
 ## 前提
 - Muse一本で誰でも遊べることを軸にする。外部サーバー分離は将来の拡張
